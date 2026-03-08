@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo CV Digital | Zumatek Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="profile-wrap">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=200" alt="Ejemplo de Cliente">
+        </div>
+
+        <h1>Ing. Roberto Méndez</h1>
+        <span class="role-tag">Arquitecto & Proyectista</span>
+        
+        <div class="location">
+            <i class="fas fa-map-marker-alt"></i> Irapuato, Gto | México
+        </div>
+
+        <div class="links-menu">
+            <a href="javascript:void(0)" class="link-btn" onclick="abrirModal('formacion')">
+                <i class="fas fa-graduation-cap"></i> Formación Académica
+            </a>
+            <a href="javascript:void(0)" class="link-btn" onclick="abrirModal('trayectoria')">
+                <i class="fas fa-briefcase"></i> Trayectoria Profesional
+            </a>
+            <a href="javascript:void(0)" class="link-btn" onclick="abrirModal('habilidades')">
+                <i class="fas fa-award"></i> Habilidades y Software
+            </a>
+            <a href="#" class="link-btn">
+                <i class="fas fa-file-pdf"></i> Descargar Curriculum Vitae
+            </a>
+            
+            <a href="https://wa.me/524622647020" target="_blank" class="link-btn btn-ws">
+                <i class="fab fa-whatsapp"></i> AGENDAR CITA POR WHATSAPP
+            </a>
+        </div>
+
+        <div class="zumatek-footer">
+            POTENCIADO POR <b>ZUMATEK</b> 🐝
+        </div>
+    </div>
+
+    <div id="customModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="cerrarModal()">&times;</span>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
